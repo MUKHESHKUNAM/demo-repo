@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.full {
+  display: flex;
+}
+nav {
+  width: 250px;
+  margin-left: 200px;
+  line-height: 1.4;
+}
+nav a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  padding: 8px 16px;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+}
+/* .left{
+  position: fixed;
+} */
+.left-top {
+  background-color: aqua;
+  padding-top: 25px;
+  padding: 20px 0px;
+}
+.left-top h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  letter-spacing: 4px;
+  font-size: 24px;
+}
+.left-bottom a {
+  display: block;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #757575 !important;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+}
+.left-bottom {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.header {
+  display: flex;
+  width: 100%;
+  gap: 750px;
+  padding-top: 25px;
+  padding: 20px 0px;
+  background-color: blanchedalmond;
+}
+
+.right-right {
+  display: flex;
+  gap: 25px;
+}
+
+.header h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 100;
+  font-size: 24px;
+}
+.right-right h2 a {
+  color: black;
+}
+.img {
+  background-image: url("https://www.w3schools.com/w3images/jeans.jpg");
+  width: 100%;
+  height: 600px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 30px;
+}
+.img h1 {
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 64px;
+  font-weight: 200;
+  padding: 30px;
+  letter-spacing: 3px;
+}
+.img h3 {
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 40px;
+  font-weight: 200;
+  padding-left: 40px;
+  letter-spacing: 3px;
+}
+button {
+  background-color: black;
+  padding: 12px 24px;
+  color: white;
+  font-size: 18px;
+  margin: 20px 40px;
+}
+.first {
+  background-color: azure;
+ 
+}
+.bar1{
+  display: flex;
+  justify-content: space-between;
+}
+.card1 {
+  img: url("https://www.w3schools.com/w3images/jeans1.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+}
+.card2{
+  background: url("https://www.w3schools.com/w3images/jeans2.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card3 {
+  background: url("https://www.w3schools.com/w3images/jeans3.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card4{
+  background: url("https://www.w3schools.com/w3images/jeans4.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.bar2{
+  display: flex;
+  justify-content: space-between;
+}
+.card2-1{
+  background: url("https://www.w3schools.com/w3images/jeans1.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card2-2{
+  background: url("https://www.w3schools.com/w3images/jeans2.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card2-3{
+  background: url("https://www.w3schools.com/w3images/jeans3.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card2-4{
+  background: url("https://www.w3schools.com/w3images/jeans4.jpg");
+  width: 200px;
+  height: 250px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+ 
